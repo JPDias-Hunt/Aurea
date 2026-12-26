@@ -1,0 +1,9 @@
+# Versions this project was developed and tested against; compatible newer minors should work.
+fastapi>=0.165,<0.200
+uvicorn[standard]>=0.54,<1.0
+SQLAlchemy>=2.1,<2.2
+pydantic>=2.13,<3
+PyJWT>=2.15,<3
+argon2-cffi>=25.1
+python-multipart>=0.0.32
+tzdata>=2024.1   # timezone database; Windows has none built in

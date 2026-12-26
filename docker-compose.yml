@@ -1,0 +1,11 @@
+services:
+  ledger:
+    build: .
+    restart: unless-stopped
+    ports: ["8000:8000"]
+    volumes: ["ledger-data:/data"]
+    environment:
+      FM_TIMEZONE: America/Sao_Paulo      # drives "today" for recurring processing and forecasts
+      FM_ALLOW_REGISTRATION: "1"          # set to 0 once everyone has an account
+volumes:
+  ledger-data:
